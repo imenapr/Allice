@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "composio": {
+      "transport": "composio"
+    }
+  }
+}

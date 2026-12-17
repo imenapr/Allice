@@ -1,0 +1,30 @@
+{
+  "llm": {
+    "provider": "gemini",
+    "gemini_model": "gemini-3.5-flash-lite",
+    "ollama_model": "llama3.2",
+    "ollama_url": "http://127.0.0.1:11434"
+  },
+  "stt": {
+    "model_size": "base.en",
+    "device": "cpu",
+    "compute_type": "int8",
+    "mic_device": null
+  },
+  "wakeword": {
+    "mode": "auto",
+    "model_path": "wakeword/alice.pkl",
+    "threshold": 0.25,
+    "hotkey": "f8"
+  },
+  "tts": {
+    "engine": "edge-tts",
+    "voice": "en-US-JennyNeural"
+  },
+  "hud": {
+    "bridge_host": "127.0.0.1",
+    "bridge_port": 8765,
+    "hud_port": 3000,
+    "fullscreen_second_monitor": true
+  }
+}

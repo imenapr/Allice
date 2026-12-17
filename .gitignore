@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local secrets & user config
+.env
+config.json
+user.md
+Memory.md
+
+# Downloaded models, caches & personal audio samples
+models/
+wakeword/*.pkl
+wakeword/*.onnx
+trainer/samples/
+*.zip
+
+# Next.js / Node
+hud/node_modules/
+hud/.next/
